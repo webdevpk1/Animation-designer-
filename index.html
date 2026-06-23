@@ -1,0 +1,548 @@
+# Animation-designer-<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inoxient Studio</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet"><style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#05010d;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+.bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.bg span{
+position:absolute;
+display:block;
+width:20px;
+height:20px;
+background:rgba(167,92,255,.15);
+border-radius:50%;
+animation:move 20s linear infinite;
+}
+
+.bg span:nth-child(1){
+left:10%;
+width:120px;
+height:120px;
+animation-delay:0s;
+}
+
+.bg span:nth-child(2){
+left:70%;
+width:180px;
+height:180px;
+animation-delay:4s;
+}
+
+.bg span:nth-child(3){
+left:40%;
+width:80px;
+height:80px;
+animation-delay:8s;
+}
+
+.bg span:nth-child(4){
+left:85%;
+width:140px;
+height:140px;
+animation-delay:2s;
+}
+
+@keyframes move{
+
+0%{
+transform:translateY(100vh) rotate(0deg);
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg);
+}
+
+}
+
+/* Navbar */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#b86cff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#b86cff;
+}
+
+/* Hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 8%;
+gap:50px;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:85px;
+line-height:1;
+font-weight:800;
+}
+
+.hero-text h1 span{
+color:#b86cff;
+}
+
+.hero-text p{
+margin-top:20px;
+font-size:20px;
+color:#bdbdbd;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#b86cff;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #b86cff;
+}
+
+/* Character */
+
+.character{
+width:420px;
+height:420px;
+border-radius:50%;
+background:radial-gradient(circle,#d3b0ff,#7d2cff);
+box-shadow:0 0 100px #8b39ff;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-25px);
+}
+
+}
+
+/* About */
+
+.about{
+padding:120px 8%;
+}
+
+.section-title{
+font-size:70px;
+margin-bottom:50px;
+}
+
+.section-title span{
+color:#b86cff;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.about-card{
+background:#0f0819;
+padding:35px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+transition:.4s;
+}
+
+.about-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(184,108,255,.4);
+}
+
+.about-card h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.about-card p{
+color:#c8c8c8;
+line-height:1.8;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding-top:120px;
+}
+
+.hero-text h1{
+font-size:55px;
+}
+
+.character{
+width:280px;
+height:280px;
+}
+
+.section-title{
+font-size:45px;
+}
+
+}
+
+</style></head><body><div class="bg">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div><header><div class="logo">INOXIENT</div><nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Projects</a>
+<a href="#">Tech</a>
+<a href="#">Contact</a>
+</nav></header><section class="hero"><div class="hero-text"><h1>I BUILD <span>MODERN</span> WEBSITES</h1><p>
+Creative Developer & Designer creating beautiful,
+fast and responsive websites.
+</p><a href="#" class="btn">View My Work</a>
+
+</div><div class="character"></div></section><section class="about"><h2 class="section-title">
+What <span>I Do</span>
+</h2><div class="about-grid"><div class="about-card">
+<h3>Web Development</h3>
+<p>
+Modern websites built with clean code,
+responsive layouts and smooth performance.
+</p>
+</div><div class="about-card">
+<h3>UI / UX Design</h3>
+<p>
+Premium interfaces with a modern look
+that improve user experience.
+</p>
+</div><div class="about-card">
+<h3>Animations</h3>
+<p>
+Interactive scrolling effects and modern
+motion design for engaging websites.
+</p>
+</div></div></section></body>
+</html><!-- PROJECTS SECTION --><section class="about"><h2 class="section-title">
+My <span>Projects</span>
+</h2><div class="about-grid"><div class="about-card">
+<h3>Portfolio Website</h3>
+<p>
+Modern animated portfolio website with
+responsive design and smooth effects.
+</p>
+</div><div class="about-card">
+<h3>Business Website</h3>
+<p>
+Professional company website designed
+for branding and online presence.
+</p>
+</div><div class="about-card">
+<h3>E-Commerce Store</h3>
+<p>
+Online shopping website with products,
+cart and modern user experience.
+</p>
+</div><div class="about-card">
+<h3>Landing Page</h3>
+<p>
+High-converting landing page with premium
+design and call-to-action sections.
+</p>
+</div></div></section><!-- TECH STACK --><section class="about"><h2 class="section-title">
+Tech <span>Stack</span>
+</h2><div class="tech-stack"><div class="tech-circle">HTML</div>
+<div class="tech-circle">CSS</div>
+<div class="tech-circle">JS</div>
+<div class="tech-circle">React</div>
+<div class="tech-circle">Node</div>
+<div class="tech-circle">PHP</div>
+<div class="tech-circle">GitHub</div>
+<div class="tech-circle">Figma</div></div></section><style>
+
+.tech-stack{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.tech-circle{
+width:140px;
+height:140px;
+border-radius:50%;
+background:linear-gradient(135deg,#b86cff,#662dff);
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:700;
+font-size:20px;
+cursor:pointer;
+box-shadow:0 0 30px rgba(184,108,255,.5);
+animation:spin 8s linear infinite;
+transition:.4s;
+}
+
+.tech-circle:hover{
+transform:scale(1.1);
+box-shadow:0 0 50px #b86cff;
+}
+
+@keyframes spin{
+
+0%{
+transform:rotate(0deg);
+}
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+.reveal{
+opacity:0;
+transform:translateY(80px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+</style><script>
+
+const reveals = document.querySelectorAll(
+'.about-card,.tech-circle'
+);
+
+window.addEventListener('scroll',()=>{
+
+reveals.forEach(item=>{
+
+const top =
+item.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+
+item.classList.add('active');
+
+}
+
+});
+
+});
+
+document.querySelectorAll(
+'.about-card,.tech-circle'
+).forEach(el=>{
+
+el.classList.add('reveal');
+
+});
+
+  </script><!-- CONTACT SECTION --><section class="about" id="contact"><h2 class="section-title">
+Let's <span>Talk</span>
+</h2><div class="contact-box"><input type="text" placeholder="Your Name"><input type="email" placeholder="Your Email"><textarea placeholder="Your Message"></textarea><button>Send Message</button>
+
+</div></section><!-- TIKTOK CTA --><section class="about"><div class="cta-box"><h2>Need A Website?</h2><p>
+If you want a professional website,
+contact me on TikTok.
+</p><a href="https://www.tiktok.com/@inoxient.abdullah.1?_r=1&_t=ZS-97R5z47lPUn"
+class="cta-btn">
+Message Me On TikTok
+</a>
+
+</div></section><!-- FOOTER --><footer><h3>INOXIENT STUDIO</h3><p>
+Web Developer • Designer • Freelancer
+</p><p style="margin-top:15px;">
+© 2025 All Rights Reserved
+</p></footer><style>
+
+.contact-box{
+max-width:800px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.contact-box input,
+.contact-box textarea{
+padding:18px;
+background:#120a1f;
+border:1px solid rgba(255,255,255,.1);
+border-radius:15px;
+outline:none;
+color:white;
+font-size:16px;
+}
+
+.contact-box textarea{
+height:180px;
+resize:none;
+}
+
+.contact-box button{
+padding:18px;
+border:none;
+background:#b86cff;
+color:white;
+font-size:18px;
+font-weight:700;
+border-radius:15px;
+cursor:pointer;
+transition:.4s;
+}
+
+.contact-box button:hover{
+box-shadow:0 0 25px #b86cff;
+}
+
+.cta-box{
+text-align:center;
+padding:80px 30px;
+background:#0f0819;
+border-radius:30px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.cta-box h2{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.cta-box p{
+color:#cfcfcf;
+font-size:20px;
+margin-bottom:30px;
+}
+
+.cta-btn{
+display:inline-block;
+padding:18px 35px;
+background:#b86cff;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+transition:.4s;
+}
+
+.cta-btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 30px #b86cff;
+}
+
+footer{
+padding:50px;
+text-align:center;
+background:#090511;
+margin-top:50px;
+}
+
+footer h3{
+font-size:30px;
+color:#b86cff;
+margin-bottom:10px;
+}
+
+.progress-bar{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+width:0%;
+background:#b86cff;
+z-index:99999;
+}
+
+</style><div class="progress-bar" id="progressBar"></div><script>
+
+window.addEventListener('scroll',()=>{
+
+let scrollTop =
+document.documentElement.scrollTop;
+
+let height =
+document.documentElement.scrollHeight -
+document.documentElement.clientHeight;
+
+let progress =
+(scrollTop / height) * 100;
+
+document.getElementById(
+'progressBar'
+).style.width = progress + '%';
+
+});
+
+</script>
